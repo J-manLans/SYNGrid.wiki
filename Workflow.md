@@ -72,7 +72,7 @@ git push --force-with-lease
 > All merges into main should be squash or rebase to maintain linear history.
 
 ### Step E: Feature Merged Back Into Main
-1. After your feature branch has been merged into `main` the other member update their branch (or start a new feature branch) by rebasing onto latest main:
+1. After your feature branch has been merged into `main` the other member update their branch by rebasing onto latest main:
 
 ```bash
 git fetch origin
