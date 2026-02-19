@@ -1,3 +1,5 @@
+[Back](home)
+
 # Two-Person Git Workflow for SynergyGrid
 This workflow is designed to minimize merge conflicts, maintain a stable main branch, and enable parallel development.
 
@@ -72,3 +74,5 @@ git pull origin main
 * **Lightweight review** in small teams: check for correctness and obvious issues; avoid unnecessary vetoes.
 * **Pull early and often**: prevents last-minute conflicts.
 * **TODO**: communicates intent if the other team member needs to check out your branch, as well as reminding yourself about where you are and what needs to be done.
+
+[Back](home)
