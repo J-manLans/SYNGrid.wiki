@@ -54,7 +54,7 @@ git rebase origin/main
 - Test locally before committing merged changes.
 - After a successful rebase, push your branch with force-with-lease:
 
-``
+```
 git push --force-with-lease
 ```
 
