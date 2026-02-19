@@ -40,31 +40,44 @@ git commit -m "Implement basic reward calculation"
 * Include **clear commit messages** describing what changed and where.
 
 ### Step C: Pull Latest `main` Frequently (specially if we're working in the same file)
-* Even if the task is not done, update your branch if the other team member have issued a PR which has been merged, also pull `main` before each session starts:
+* Even if your feature is not finished, keep your branch up-to-date with merged PRs from main. Always start each session by rebasing onto the latest `main:
 
 ```bash
-# More flexible
+# Fetch latest changes from remote
 git fetch
-git merge origin/main
 
-# More straight forward, but u need to have commited all
-# your ongoing changes for it to work and decide upon merg
-# strategy or set it with git config pull.rebase true (or what strategy you choose)
-git pull origin main
+Rebase your branch on top of latest main
+git rebase origin/main
 ```
 
-* Resolve any conflicts immediately.
-* Test locally before committing merged changes.
-* Push branch updates and continue working on your branch afterward.
+- Resolve any conflicts immediately.
+- Test locally before committing merged changes.
+- After a successful rebase, push your branch with force-with-lease:
+
+``
+git push --force-with-lease
+```
 
 ### Step D: Create Pull Request (PR)
-* When a logical unit (method or feature) is ready, first pull `main` into your branch, resolve any conflicts and make sure everything works as intended, then open a PR against `main`.
-* The other team member reviews the PR:
-  * Check logic, style, and tests.
-  * Identify **blocking issues**; otherwise merge.
+- Once a logical unit (method or feature) is ready:
+  1. Rebase one last time onto main.
+  2. Resolve conflicts and verify functionality.
+  3. Open PR against main.
+- Review by your teammate:
+  1. Check logic, style, and tests.
+  2. Identify any blocking issues.
+  3. Merge only after approval.
+
+> All merges into main should be squash or rebase to maintain linear history.
 
 ### Step E: Feature Merged Back Into Main
-1. After your feature branch has been merged into `main` the other member **pulls `main`** before continuing work to stay up-to-date.
+1. After your feature branch has been merged into `main` the other member update their branch (or start a new feature branch) by rebasing onto latest main:
+
+```bash
+git fetch origin
+git rebase origin/main
+git push --force-with-lease
+```
 
 ## 3. Best Practices
 * **Work in isolated methods or blocks** to reduce conflicts.
