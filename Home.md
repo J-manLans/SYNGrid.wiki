@@ -1,1 +1,1 @@
-Welcome to the SynergyGrid wiki!
+# Welcome to the SynergyGrid wiki!
