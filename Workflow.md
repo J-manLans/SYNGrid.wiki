@@ -56,6 +56,7 @@ git rebase origin/main
 
 ```
 git push --force-with-lease
+# If no rebase have been made a regular git push works fine.
 ```
 
 ### Step D: Create Pull Request (PR)
