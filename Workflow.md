@@ -1,5 +1,5 @@
 # Two-Person Git Workflow for SynergyGrid
-This workflow is designed to minimize merge conflicts, maintain a stable main branch, and enable parallel development for two team members.
+This workflow is designed to minimize merge conflicts, maintain a stable main branch, and enable parallel development.
 
 ## 1. Branch Structure
 - **`main`**: always stable and tested.
