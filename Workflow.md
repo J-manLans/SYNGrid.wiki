@@ -40,30 +40,43 @@ git commit -m "Implement basic reward calculation"
 * Include **clear commit messages** describing what changed and where.
 
 ### Step C: Pull Latest `main` Frequently (specially if we're working in the same file)
-* Even if your feature is not finished, keep your branch up-to-date with merged PRs from main. Always start each session by rebasing onto the latest `main:
+- Even if the task is not done, update your branch if the other team member have issued a PR which has been merged:
 
 ```bash
-# Fetch latest changes from remote
+# More flexible
 git fetch
 
-Rebase your branch on top of latest main
+git merge origin/main # Messier history
+git push
+```
+
+Or:
+
+```bash
+# Replays your commits on top of main for a cleaner, linear history. You must have branched from
+# main though, rebasing on a branch branched from something else can overwrite commits unexpectedly
 git rebase origin/main
+# Rebase rewrites history; ensures you don't overwrite commits on the branch you're working on
+git push --force-with-lease
+```
+
+Not recommended:
+
+```bash
+# More straight forward, but you need to have decide upon merging strategy or set it:
+# git config pull.rebase true, for example (or what strategy you choose (merge is default))
+git pull origin main
 ```
 
 - Resolve any conflicts immediately.
 - Test locally before committing merged changes.
-- After a successful rebase, push your branch with force-with-lease:
-
-```
-git push --force-with-lease
-# If no rebase have been made a regular git push works fine.
-```
+- Push branch updates and continue working on your branch afterward.
 
 ### Step D: Create Pull Request (PR)
 - Once a logical unit (method or feature) is ready:
-  1. Rebase one last time onto main.
+  1. Rebase one last time onto `main`.
   2. Resolve conflicts and verify functionality.
-  3. Open PR against main.
+  3. Push and open PR against `main`.
 - Review by your teammate:
   1. Check logic, style, and tests.
   2. Identify any blocking issues.
@@ -72,13 +85,7 @@ git push --force-with-lease
 > All merges into main should be squash or rebase to maintain linear history.
 
 ### Step E: Feature Merged Back Into Main
-1. After your feature branch has been merged into `main` the other member update their branch by rebasing onto latest main:
-
-```bash
-git fetch origin
-git rebase origin/main
-git push --force-with-lease
-```
+- After your feature branch has been merged into `main` the other member update their branch according to step C above.
 
 ## 3. Best Practices
 * **Work in isolated methods or blocks** to reduce conflicts.
