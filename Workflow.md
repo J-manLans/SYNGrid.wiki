@@ -40,7 +40,7 @@ git commit -m "Implement basic reward calculation"
 * Include **clear commit messages** describing what changed and where.
 
 ### Step C: Pull Latest `main` Frequently (specially if we're working in the same file)
-- Even if the task is not done, update your branch if the other team member have issued a PR which has been merged:
+Even if the task is not done, update your branch if the other team member have issued a PR which has been merged:
 
 ```bash
 # More flexible
@@ -85,7 +85,7 @@ git pull origin main
 > All merges into main should be squash or rebase to maintain linear history.
 
 ### Step E: Feature Merged Back Into Main
-- After your feature branch has been merged into `main` the other member update their branch according to step C above.
+After your feature branch has been merged into `main` the other member update their branch according to step C above.
 
 ## 3. Best Practices
 * **Work in isolated methods or blocks** to reduce conflicts.
