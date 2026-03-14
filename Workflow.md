@@ -1,5 +1,5 @@
-[Se Workflow i repot](https://github.com/J-manLans/SynergyGrid/blob/main/dev/workflow.md)
 - [**Home**](home)
+- [workflow.md](https://github.com/J-manLans/SynergyGrid/blob/main/dev/workflow.md)
 
 # Two-Person Git Workflow for SynergyGrid
 This workflow is designed to minimize merge conflicts, maintain a stable main branch, and enable parallel development.
