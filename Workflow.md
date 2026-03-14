@@ -1,2 +1,0 @@
-- [**Home**](home)
-- [workflow.md](https://github.com/J-manLans/SynergyGrid/blob/main/dev/workflow.md)
