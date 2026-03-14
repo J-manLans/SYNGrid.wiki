@@ -1,3 +1,4 @@
+[Se Workflow i repot](https://github.com/<user>/<repo>/blob/main/docs/workflow.md)
 - [**Home**](home)
 
 # Two-Person Git Workflow for SynergyGrid
