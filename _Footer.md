@@ -1,3 +1,3 @@
 - [**Home**](home)
 - [**Workflow**](https://github.com/J-manLans/SynergyGrid/blob/main/docs/workflow.md)
-- [**Code Style](https://github.com/J-manLans/SynergyGrid/blob/main/docs/code_style.md)
+- [**Code Style**](https://github.com/J-manLans/SynergyGrid/blob/main/docs/code_style.md)
